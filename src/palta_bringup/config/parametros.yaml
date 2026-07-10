@@ -1,0 +1,30 @@
+# Parámetros globales del sistema de inspección.
+puente_coppelia:
+  ros__parameters:
+    frecuencia_hz: 20.0
+    rutas_articulaciones: ["/brazo/joint1", "/brazo/joint2", "/brazo/joint3",
+                           "/brazo/joint4", "/brazo/joint5", "/brazo/joint6"]
+    rutas_actuadores: ["/tijera/actuador1", "/tijera/actuador2"]
+    ruta_camara: "/brazo/camara_rgbd"
+
+nodo_elevacion:
+  ros__parameters:
+    ganancia_kp: 4000.0
+    ganancia_ksync: 500.0
+    tolerancia: 0.005
+
+nodo_mision:
+  ros__parameters:
+    numero_arboles: 4
+    paradas_por_arbol: 3
+    altura_referencia: 0.60
+
+nodo_secuencia_inspeccion:
+  ros__parameters:
+    ruta_pesos: ""          # ruta a los pesos YOLO; vacío usa detector stub
+    profundidad_sintetica: 0.45
+    radio_asociacion: 0.05
+
+nodo_interfaz:
+  ros__parameters:
+    arboles_totales: 4

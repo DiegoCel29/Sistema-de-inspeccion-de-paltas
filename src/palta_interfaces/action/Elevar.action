@@ -1,0 +1,7 @@
+# Eleva la plataforma hasta una altura de referencia.
+float64 altura_referencia    # altura objetivo [m]
+---
+bool    alcanzado            # true si se alcanzó dentro de tolerancia
+float64 altura_final         # altura medida al finalizar [m]
+---
+float64 altura_actual        # realimentación de altura durante el ascenso [m]

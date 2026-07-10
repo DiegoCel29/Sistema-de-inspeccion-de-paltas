@@ -1,0 +1,5 @@
+# Solicita capturar y detectar desde una configuración articular dada.
+float64[] articulaciones     # configuración objetivo del brazo [rad]
+---
+bool         capturada       # true si la captura fue exitosa
+Deteccion[]  detecciones     # detecciones obtenidas en la pose

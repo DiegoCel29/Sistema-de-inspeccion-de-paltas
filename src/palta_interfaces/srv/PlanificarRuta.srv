@@ -1,0 +1,6 @@
+# Solicita una trayectoria articular entre dos configuraciones.
+float64[] config_inicial     # configuración de partida [rad]
+float64[] config_objetivo    # configuración objetivo [rad]
+---
+bool      exito              # true si se encontró ruta
+float64[] ruta               # secuencia de configuraciones aplanada (n*6)

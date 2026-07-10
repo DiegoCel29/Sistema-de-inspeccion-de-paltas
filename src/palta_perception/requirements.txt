@@ -1,0 +1,5 @@
+# Dependencias del módulo de percepción.
+numpy>=1.24
+# Para el detector real (DetectorYolo); el stub no las necesita.
+ultralytics>=8.1.0
+# torch debe coincidir con el JetPack del Jetson (instalar la rueda oficial de NVIDIA).

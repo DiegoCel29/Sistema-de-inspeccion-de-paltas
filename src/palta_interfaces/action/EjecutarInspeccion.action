@@ -1,0 +1,7 @@
+# Ejecuta la secuencia de inspección (poses predefinidas) en un árbol.
+int32 id_arbol               # identificador del árbol
+---
+int32 conteo_final           # frutos únicos contados en el árbol
+---
+int32 pose_actual            # índice de la pose en ejecución
+int32 detecciones_pose       # detecciones válidas en la pose actual

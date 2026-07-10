@@ -1,0 +1,16 @@
+# Artefactos de compilación de ROS 2 / colcon
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Pesos del modelo (grandes)
+*.pt
+
+# Documentos de planificación / apoyo (no forman parte del código)
+PasosSimulacion.md
+PlanSimulacion_CoppeliaSim.md
+PlanTrabajo_Codigos_Cap4.md
+RESTAURAR.md

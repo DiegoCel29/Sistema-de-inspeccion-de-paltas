@@ -1,0 +1,7 @@
+# Posiciona reactivamente el módulo de inspección hasta una altura objetivo.
+float64 altura_objetivo      # altura del efector respecto a la plataforma [m]
+---
+bool      exito              # true si se alcanzó la altura objetivo
+float64[] config_final       # configuración articular final [rad]
+---
+float64[] config_actual      # realimentación de la configuración actual [rad]

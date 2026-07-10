@@ -1,0 +1,10 @@
+# Dataset Avocado Detection (v2) — Roboflow Universe, formato YOLOv8.
+# Ajusta 'path' a la carpeta donde descargaste/exportaste el dataset.
+path: ./avocado_detection_v2
+train: train/images       # 1042 imágenes
+val: valid/images         # 100 imágenes
+test: test/images         # 50 imágenes
+
+# Una sola clase de interés.
+names:
+  0: palta

@@ -1,0 +1,10 @@
+puente_coppelia:
+  ros__parameters:
+    host: "localhost"
+    puerto: 23000
+    frecuencia_hz: 20.0
+    factor_pulso: 0.0005        # m por pulso Hall (calibrar en campo)
+    pwm_maximo: 255.0
+    velocidad_maxima: 0.012     # m/s del actuador TiMOTION MA2
+    distancia_cercana: 0.05     # plano cercano de la cámara [m]
+    distancia_lejana: 10.0      # plano lejano de la cámara [m]
